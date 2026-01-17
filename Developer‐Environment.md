@@ -1,0 +1,3 @@
+- Windows Server 2016
+- Azure DevOps
+- Visual Studio 2019
