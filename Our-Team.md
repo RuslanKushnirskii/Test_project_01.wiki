@@ -1,2 +1,2 @@
-# yamanekoo Кушнирский Руслан
-# psychemisss Жуковский Дмитрий
+# RuslanKushnirskii Кушнирский Руслан
+# DmitriiZhukovskii Жуковский Дмитрий
